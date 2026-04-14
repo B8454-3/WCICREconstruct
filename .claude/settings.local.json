@@ -1,0 +1,13 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(python:*)",
+      "Bash(conda run:*)",
+      "Bash(D:/anaconda/anaconda/envs/meibo/python.exe:*)",
+      "Bash(/d/anaconda/anaconda/envs/meibo/python.exe:*)",
+      "Bash(CONDA_NO_PLUGINS=true conda run:*)",
+      "Bash(PYTHONIOENCODING=utf-8 conda run:*)",
+      "WebSearch"
+    ]
+  }
+}

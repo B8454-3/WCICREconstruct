@@ -1,0 +1,8 @@
+# Ignore data inputs and generated lake outputs, but keep empty directories
+!data/
+data/**
+!data/.gitkeep
+
+!lake_data/
+lake_data/**
+!lake_data/.gitkeep
